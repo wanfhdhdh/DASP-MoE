@@ -12,18 +12,17 @@ model:
     bsn_num_module: 9
     DCL1_num: 2
     DCL2_num: 7
-    # 掩膜组合
+   
     mask_type: 'o_a45_deephui_thick45'
     
-    # ============ [MoE 参数] ============
-    extend_large: True   # 开启大核
-    use_moe: True        # 开启 MoE
-    hard_moe: True       # True=Top2硬路由, False=软路由
+   
+    extend_large: True   
+    use_moe: True        
+    hard_moe: True       
     
-    # ============ [新增 DINOv2 语义引导参数] ============
-    use_semantic: True        # 启用语义引导
-    semantic_encoder_type: 'DINOv2_ViT_Small'  # 使用DINOv2 ViT-Small
-
+    
+    use_semantic: True        
+    semantic_encoder_type: 'DINOv2_ViT_Small' 
 model_input: ['noisy']
 
 trainer: Trainer
