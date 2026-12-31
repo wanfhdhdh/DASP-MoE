@@ -194,7 +194,7 @@ class ThickAngle45MaskedConv2d(nn.Conv2d):
         return super().forward(x)
 
 class SuperHuiMaskedConv2d(nn.Conv2d):
-    """超深回字掩膜 - 9×9的增强版"""
+
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.register_buffer('mask', self.weight.data.clone())
